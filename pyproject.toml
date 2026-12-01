@@ -1,0 +1,18 @@
+[project]
+name = "benzophenone-pes-geometries"
+version = "0.1.0"
+description = "Multi-manifold geometry sampling and Minimum Spanning Tree orbital-seeding dataset for Benzophenone (C13H10O, 66 DOFs)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "pandas>=2.0",
+    "matplotlib>=3.8",
+    "h5py>=3.10",
+    "rdkit>=2024.3",
+    "ase>=3.23",
+    "geodesic-interpolate>=1.0.0",
+    "tblite>=0.4.0",
+]

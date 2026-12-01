@@ -1,0 +1,299 @@
+HEADER    BENZOPHENONE SKELETAL ANCHORS (S0, T1, SEAM PROTOTYPES)
+MODEL        1
+REMARK   1 ANCHOR_NAME S0_min_P
+HETATM    1 O1   BZP A   1       0.096  -1.563  -2.076  1.00  0.00           O
+HETATM    2 C2   BZP A   1       0.051  -0.833  -1.106  1.00  0.00           C
+HETATM    3 C3   BZP A   1       1.285  -0.406  -0.396  1.00  0.00           C
+HETATM    4 C4   BZP A   1       1.310  -0.206   0.982  1.00  0.00           C
+HETATM    5 C5   BZP A   1       2.489   0.157   1.607  1.00  0.00           C
+HETATM    6 C6   BZP A   1       3.646   0.333   0.866  1.00  0.00           C
+HETATM    7 C7   BZP A   1       3.631   0.125  -0.504  1.00  0.00           C
+HETATM    8 C8   BZP A   1       2.459  -0.254  -1.131  1.00  0.00           C
+HETATM    9 C9   BZP A   1      -1.240  -0.325  -0.574  1.00  0.00           C
+HETATM   10 C10  BZP A   1      -1.355   0.942  -0.005  1.00  0.00           C
+HETATM   11 C11  BZP A   1      -2.584   1.388   0.445  1.00  0.00           C
+HETATM   12 C12  BZP A   1      -3.702   0.576   0.342  1.00  0.00           C
+HETATM   13 C13  BZP A   1      -3.596  -0.680  -0.233  1.00  0.00           C
+HETATM   14 C14  BZP A   1      -2.374  -1.124  -0.700  1.00  0.00           C
+HETATM   15 H15  BZP A   1       0.413  -0.359   1.565  1.00  0.00           H
+HETATM   16 H16  BZP A   1       2.506   0.304   2.677  1.00  0.00           H
+HETATM   17 H17  BZP A   1       4.562   0.625   1.358  1.00  0.00           H
+HETATM   18 H18  BZP A   1       4.534   0.253  -1.082  1.00  0.00           H
+HETATM   19 H19  BZP A   1       2.429  -0.431  -2.196  1.00  0.00           H
+HETATM   20 H20  BZP A   1      -0.488   1.583   0.061  1.00  0.00           H
+HETATM   21 H21  BZP A   1      -2.671   2.374   0.879  1.00  0.00           H
+HETATM   22 H22  BZP A   1      -4.658   0.927   0.703  1.00  0.00           H
+HETATM   23 H23  BZP A   1      -4.469  -1.310  -0.322  1.00  0.00           H
+HETATM   24 H24  BZP A   1      -2.274  -2.096  -1.160  1.00  0.00           H
+ENDMDL
+MODEL        2
+REMARK   1 ANCHOR_NAME S0_min_M
+HETATM    1 O1   BZP A   1       0.096  -1.563   2.076  1.00  0.00           O
+HETATM    2 C2   BZP A   1       0.051  -0.833   1.106  1.00  0.00           C
+HETATM    3 C3   BZP A   1       1.285  -0.406   0.396  1.00  0.00           C
+HETATM    4 C4   BZP A   1       1.310  -0.206  -0.982  1.00  0.00           C
+HETATM    5 C5   BZP A   1       2.489   0.157  -1.607  1.00  0.00           C
+HETATM    6 C6   BZP A   1       3.646   0.333  -0.866  1.00  0.00           C
+HETATM    7 C7   BZP A   1       3.631   0.125   0.504  1.00  0.00           C
+HETATM    8 C8   BZP A   1       2.459  -0.254   1.131  1.00  0.00           C
+HETATM    9 C9   BZP A   1      -1.240  -0.325   0.574  1.00  0.00           C
+HETATM   10 C10  BZP A   1      -1.355   0.942   0.005  1.00  0.00           C
+HETATM   11 C11  BZP A   1      -2.584   1.388  -0.445  1.00  0.00           C
+HETATM   12 C12  BZP A   1      -3.702   0.576  -0.342  1.00  0.00           C
+HETATM   13 C13  BZP A   1      -3.596  -0.680   0.233  1.00  0.00           C
+HETATM   14 C14  BZP A   1      -2.374  -1.124   0.700  1.00  0.00           C
+HETATM   15 H15  BZP A   1       0.413  -0.359  -1.565  1.00  0.00           H
+HETATM   16 H16  BZP A   1       2.506   0.304  -2.677  1.00  0.00           H
+HETATM   17 H17  BZP A   1       4.562   0.625  -1.358  1.00  0.00           H
+HETATM   18 H18  BZP A   1       4.534   0.253   1.082  1.00  0.00           H
+HETATM   19 H19  BZP A   1       2.429  -0.431   2.196  1.00  0.00           H
+HETATM   20 H20  BZP A   1      -0.488   1.583  -0.061  1.00  0.00           H
+HETATM   21 H21  BZP A   1      -2.671   2.374  -0.879  1.00  0.00           H
+HETATM   22 H22  BZP A   1      -4.658   0.927  -0.703  1.00  0.00           H
+HETATM   23 H23  BZP A   1      -4.469  -1.310   0.322  1.00  0.00           H
+HETATM   24 H24  BZP A   1      -2.274  -2.096   1.160  1.00  0.00           H
+ENDMDL
+MODEL        3
+REMARK   1 ANCHOR_NAME T1_min
+HETATM    1 O1   BZP A   1       0.095  -1.545  -2.052  1.00  0.00           O
+HETATM    2 C2   BZP A   1       0.049  -0.791  -1.051  1.00  0.00           C
+HETATM    3 C3   BZP A   1       1.270  -0.362  -0.376  1.00  0.00           C
+HETATM    4 C4   BZP A   1       1.319  -0.013   0.979  1.00  0.00           C
+HETATM    5 C5   BZP A   1       2.516   0.359   1.555  1.00  0.00           C
+HETATM    6 C6   BZP A   1       3.686   0.367   0.807  1.00  0.00           C
+HETATM    7 C7   BZP A   1       3.649  -0.029  -0.523  1.00  0.00           C
+HETATM    8 C8   BZP A   1       2.466  -0.409  -1.116  1.00  0.00           C
+HETATM    9 C9   BZP A   1      -1.228  -0.317  -0.526  1.00  0.00           C
+HETATM   10 C10  BZP A   1      -1.373   0.885   0.179  1.00  0.00           C
+HETATM   11 C11  BZP A   1      -2.617   1.281   0.623  1.00  0.00           C
+HETATM   12 C12  BZP A   1      -3.740   0.509   0.356  1.00  0.00           C
+HETATM   13 C13  BZP A   1      -3.606  -0.656  -0.387  1.00  0.00           C
+HETATM   14 C14  BZP A   1      -2.376  -1.068  -0.844  1.00  0.00           C
+HETATM   15 H15  BZP A   1       0.435  -0.077   1.595  1.00  0.00           H
+HETATM   16 H16  BZP A   1       2.539   0.623   2.602  1.00  0.00           H
+HETATM   17 H17  BZP A   1       4.619   0.660   1.265  1.00  0.00           H
+HETATM   18 H18  BZP A   1       4.554  -0.038  -1.112  1.00  0.00           H
+HETATM   19 H19  BZP A   1       2.431  -0.717  -2.149  1.00  0.00           H
+HETATM   20 H20  BZP A   1      -0.524   1.533   0.338  1.00  0.00           H
+HETATM   21 H21  BZP A   1      -2.713   2.212   1.162  1.00  0.00           H
+HETATM   22 H22  BZP A   1      -4.710   0.825   0.708  1.00  0.00           H
+HETATM   23 H23  BZP A   1      -4.475  -1.259  -0.611  1.00  0.00           H
+HETATM   24 H24  BZP A   1      -2.266  -1.972  -1.422  1.00  0.00           H
+ENDMDL
+MODEL        4
+REMARK   1 ANCHOR_NAME TS_S0_planar
+HETATM    1 O1   BZP A   1       0.085  -1.379  -1.831  1.00  0.00           O
+HETATM    2 C2   BZP A   1       0.040  -0.645  -0.857  1.00  0.00           C
+HETATM    3 C3   BZP A   1       1.348  -0.265  -0.231  1.00  0.00           C
+HETATM    4 C4   BZP A   1       1.582   0.523   0.895  1.00  0.00           C
+HETATM    5 C5   BZP A   1       2.872   0.821   1.299  1.00  0.00           C
+HETATM    6 C6   BZP A   1       3.965   0.351   0.593  1.00  0.00           C
+HETATM    7 C7   BZP A   1       3.756  -0.439  -0.525  1.00  0.00           C
+HETATM    8 C8   BZP A   1       2.471  -0.733  -0.928  1.00  0.00           C
+HETATM    9 C9   BZP A   1      -1.319  -0.208  -0.397  1.00  0.00           C
+HETATM   10 C10  BZP A   1      -1.654   0.644   0.654  1.00  0.00           C
+HETATM   11 C11  BZP A   1      -2.977   0.891   0.975  1.00  0.00           C
+HETATM   12 C12  BZP A   1      -4.005   0.296   0.266  1.00  0.00           C
+HETATM   13 C13  BZP A   1      -3.695  -0.549  -0.787  1.00  0.00           C
+HETATM   14 C14  BZP A   1      -2.377  -0.797  -1.104  1.00  0.00           C
+HETATM   15 H15  BZP A   1       0.782   0.887   1.512  1.00  0.00           H
+HETATM   16 H16  BZP A   1       3.021   1.431   2.178  1.00  0.00           H
+HETATM   17 H17  BZP A   1       4.967   0.593   0.915  1.00  0.00           H
+HETATM   18 H18  BZP A   1       4.596  -0.822  -1.086  1.00  0.00           H
+HETATM   19 H19  BZP A   1       2.304  -1.341  -1.805  1.00  0.00           H
+HETATM   20 H20  BZP A   1      -0.909   1.171   1.220  1.00  0.00           H
+HETATM   21 H21  BZP A   1      -3.205   1.560   1.793  1.00  0.00           H
+HETATM   22 H22  BZP A   1      -5.034   0.493   0.527  1.00  0.00           H
+HETATM   23 H23  BZP A   1      -4.483  -1.018  -1.358  1.00  0.00           H
+HETATM   24 H24  BZP A   1      -2.132  -1.463  -1.918  1.00  0.00           H
+ENDMDL
+MODEL        5
+REMARK   1 ANCHOR_NAME TS_S0_perp
+HETATM    1 O1   BZP A   1       0.167  -0.373  -2.610  1.00  0.00           O
+HETATM    2 C2   BZP A   1       0.095  -0.208  -1.412  1.00  0.00           C
+HETATM    3 C3   BZP A   1       1.291  -0.186  -0.536  1.00  0.00           C
+HETATM    4 C4   BZP A   1       1.189  -0.095   0.851  1.00  0.00           C
+HETATM    5 C5   BZP A   1       2.332  -0.085   1.628  1.00  0.00           C
+HETATM    6 C6   BZP A   1       3.582  -0.165   1.033  1.00  0.00           C
+HETATM    7 C7   BZP A   1       3.691  -0.256  -0.346  1.00  0.00           C
+HETATM    8 C8   BZP A   1       2.553  -0.269  -1.127  1.00  0.00           C
+HETATM    9 C9   BZP A   1      -1.218   0.000  -0.722  1.00  0.00           C
+HETATM   10 C10  BZP A   1      -1.699   1.288  -0.518  1.00  0.00           C
+HETATM   11 C11  BZP A   1      -2.924   1.480   0.095  1.00  0.00           C
+HETATM   12 C12  BZP A   1      -3.674   0.391   0.506  1.00  0.00           C
+HETATM   13 C13  BZP A   1      -3.200  -0.893   0.298  1.00  0.00           C
+HETATM   14 C14  BZP A   1      -1.977  -1.091  -0.318  1.00  0.00           C
+HETATM   15 H15  BZP A   1       0.217  -0.033   1.318  1.00  0.00           H
+HETATM   16 H16  BZP A   1       2.251  -0.015   2.703  1.00  0.00           H
+HETATM   17 H17  BZP A   1       4.471  -0.156   1.646  1.00  0.00           H
+HETATM   18 H18  BZP A   1       4.665  -0.318  -0.808  1.00  0.00           H
+HETATM   19 H19  BZP A   1       2.612  -0.342  -2.203  1.00  0.00           H
+HETATM   20 H20  BZP A   1      -1.111   2.134  -0.843  1.00  0.00           H
+HETATM   21 H21  BZP A   1      -3.294   2.483   0.251  1.00  0.00           H
+HETATM   22 H22  BZP A   1      -4.630   0.543   0.987  1.00  0.00           H
+HETATM   23 H23  BZP A   1      -3.786  -1.744   0.613  1.00  0.00           H
+HETATM   24 H24  BZP A   1      -1.605  -2.091  -0.486  1.00  0.00           H
+ENDMDL
+MODEL        6
+REMARK   1 ANCHOR_NAME ISC_doorway_S1T2
+HETATM    1 O1   BZP A   1       0.101  -1.257  -2.222  1.00  0.00           O
+HETATM    2 C2   BZP A   1       0.059  -0.542  -1.170  1.00  0.00           C
+HETATM    3 C3   BZP A   1       1.270  -0.286  -0.415  1.00  0.00           C
+HETATM    4 C4   BZP A   1       1.314   0.129   0.925  1.00  0.00           C
+HETATM    5 C5   BZP A   1       2.520   0.419   1.526  1.00  0.00           C
+HETATM    6 C6   BZP A   1       3.713   0.264   0.832  1.00  0.00           C
+HETATM    7 C7   BZP A   1       3.680  -0.204  -0.477  1.00  0.00           C
+HETATM    8 C8   BZP A   1       2.491  -0.501  -1.095  1.00  0.00           C
+HETATM    9 C9   BZP A   1      -1.235  -0.213  -0.566  1.00  0.00           C
+HETATM   10 C10  BZP A   1      -1.437   0.961   0.166  1.00  0.00           C
+HETATM   11 C11  BZP A   1      -2.694   1.263   0.651  1.00  0.00           C
+HETATM   12 C12  BZP A   1      -3.762   0.409   0.419  1.00  0.00           C
+HETATM   13 C13  BZP A   1      -3.571  -0.737  -0.339  1.00  0.00           C
+HETATM   14 C14  BZP A   1      -2.326  -1.052  -0.839  1.00  0.00           C
+HETATM   15 H15  BZP A   1       0.413   0.171   1.518  1.00  0.00           H
+HETATM   16 H16  BZP A   1       2.533   0.739   2.558  1.00  0.00           H
+HETATM   17 H17  BZP A   1       4.653   0.479   1.315  1.00  0.00           H
+HETATM   18 H18  BZP A   1       4.601  -0.330  -1.028  1.00  0.00           H
+HETATM   19 H19  BZP A   1       2.456  -0.859  -2.112  1.00  0.00           H
+HETATM   20 H20  BZP A   1      -0.631   1.666   0.304  1.00  0.00           H
+HETATM   21 H21  BZP A   1      -2.841   2.181   1.202  1.00  0.00           H
+HETATM   22 H22  BZP A   1      -4.738   0.643   0.817  1.00  0.00           H
+HETATM   23 H23  BZP A   1      -4.400  -1.400  -0.540  1.00  0.00           H
+HETATM   24 H24  BZP A   1      -2.171  -1.941  -1.429  1.00  0.00           H
+ENDMDL
+MODEL        7
+REMARK   1 ANCHOR_NAME ISC_pyramidal_S1T1
+HETATM    1 O1   BZP A   1       0.130  -1.523  -2.025  1.00  0.00           O
+HETATM    2 C2   BZP A   1       0.041  -0.558  -1.154  1.00  0.00           C
+HETATM    3 C3   BZP A   1       1.281  -0.303  -0.416  1.00  0.00           C
+HETATM    4 C4   BZP A   1       1.319   0.038   0.944  1.00  0.00           C
+HETATM    5 C5   BZP A   1       2.523   0.353   1.538  1.00  0.00           C
+HETATM    6 C6   BZP A   1       3.710   0.286   0.820  1.00  0.00           C
+HETATM    7 C7   BZP A   1       3.681  -0.111  -0.511  1.00  0.00           C
+HETATM    8 C8   BZP A   1       2.491  -0.428  -1.124  1.00  0.00           C
+HETATM    9 C9   BZP A   1      -1.233  -0.228  -0.553  1.00  0.00           C
+HETATM   10 C10  BZP A   1      -1.432   0.963   0.162  1.00  0.00           C
+HETATM   11 C11  BZP A   1      -2.689   1.298   0.618  1.00  0.00           C
+HETATM   12 C12  BZP A   1      -3.770   0.457   0.384  1.00  0.00           C
+HETATM   13 C13  BZP A   1      -3.586  -0.708  -0.349  1.00  0.00           C
+HETATM   14 C14  BZP A   1      -2.341  -1.055  -0.820  1.00  0.00           C
+HETATM   15 H15  BZP A   1       0.420   0.028   1.539  1.00  0.00           H
+HETATM   16 H16  BZP A   1       2.538   0.628   2.583  1.00  0.00           H
+HETATM   17 H17  BZP A   1       4.649   0.508   1.303  1.00  0.00           H
+HETATM   18 H18  BZP A   1       4.600  -0.179  -1.076  1.00  0.00           H
+HETATM   19 H19  BZP A   1       2.462  -0.736  -2.157  1.00  0.00           H
+HETATM   20 H20  BZP A   1      -0.608   1.643   0.319  1.00  0.00           H
+HETATM   21 H21  BZP A   1      -2.830   2.223   1.157  1.00  0.00           H
+HETATM   22 H22  BZP A   1      -4.746   0.713   0.766  1.00  0.00           H
+HETATM   23 H23  BZP A   1      -4.425  -1.356  -0.554  1.00  0.00           H
+HETATM   24 H24  BZP A   1      -2.186  -1.955  -1.395  1.00  0.00           H
+ENDMDL
+MODEL        8
+REMARK   1 ANCHOR_NAME TICT_perp_triplet
+HETATM    1 O1   BZP A   1       0.064  -0.044  -2.659  1.00  0.00           O
+HETATM    2 C2   BZP A   1       0.143   0.120  -1.372  1.00  0.00           C
+HETATM    3 C3   BZP A   1       1.265  -0.069  -0.546  1.00  0.00           C
+HETATM    4 C4   BZP A   1       1.212  -0.009   0.867  1.00  0.00           C
+HETATM    5 C5   BZP A   1       2.359  -0.130   1.613  1.00  0.00           C
+HETATM    6 C6   BZP A   1       3.590  -0.334   0.994  1.00  0.00           C
+HETATM    7 C7   BZP A   1       3.650  -0.408  -0.395  1.00  0.00           C
+HETATM    8 C8   BZP A   1       2.526  -0.296  -1.168  1.00  0.00           C
+HETATM    9 C9   BZP A   1      -1.214   0.164  -0.695  1.00  0.00           C
+HETATM   10 C10  BZP A   1      -1.807   1.394  -0.476  1.00  0.00           C
+HETATM   11 C11  BZP A   1      -3.040   1.439   0.159  1.00  0.00           C
+HETATM   12 C12  BZP A   1      -3.668   0.269   0.544  1.00  0.00           C
+HETATM   13 C13  BZP A   1      -3.070  -0.956   0.302  1.00  0.00           C
+HETATM   14 C14  BZP A   1      -1.838  -1.016  -0.331  1.00  0.00           C
+HETATM   15 H15  BZP A   1       0.260   0.135   1.359  1.00  0.00           H
+HETATM   16 H16  BZP A   1       2.302  -0.078   2.690  1.00  0.00           H
+HETATM   17 H17  BZP A   1       4.483  -0.446   1.588  1.00  0.00           H
+HETATM   18 H18  BZP A   1       4.604  -0.557  -0.883  1.00  0.00           H
+HETATM   19 H19  BZP A   1       2.558  -0.350  -2.245  1.00  0.00           H
+HETATM   20 H20  BZP A   1      -1.315   2.303  -0.785  1.00  0.00           H
+HETATM   21 H21  BZP A   1      -3.504   2.397   0.343  1.00  0.00           H
+HETATM   22 H22  BZP A   1      -4.633   0.309   1.026  1.00  0.00           H
+HETATM   23 H23  BZP A   1      -3.559  -1.872   0.597  1.00  0.00           H
+HETATM   24 H24  BZP A   1      -1.367  -1.966  -0.530  1.00  0.00           H
+ENDMDL
+MODEL        9
+REMARK   1 ANCHOR_NAME MECI_S1S0_pyr_twist
+HETATM    1 O1   BZP A   1       0.038   0.138  -2.577  1.00  0.00           O
+HETATM    2 C2   BZP A   1       0.163   0.460  -1.272  1.00  0.00           C
+HETATM    3 C3   BZP A   1       1.285   0.058  -0.507  1.00  0.00           C
+HETATM    4 C4   BZP A   1       1.302   0.161   0.901  1.00  0.00           C
+HETATM    5 C5   BZP A   1       2.448  -0.120   1.605  1.00  0.00           C
+HETATM    6 C6   BZP A   1       3.607  -0.513   0.941  1.00  0.00           C
+HETATM    7 C7   BZP A   1       3.603  -0.608  -0.447  1.00  0.00           C
+HETATM    8 C8   BZP A   1       2.473  -0.332  -1.174  1.00  0.00           C
+HETATM    9 C9   BZP A   1      -1.212   0.331  -0.654  1.00  0.00           C
+HETATM   10 C10  BZP A   1      -1.931   1.485  -0.387  1.00  0.00           C
+HETATM   11 C11  BZP A   1      -3.174   1.379   0.216  1.00  0.00           C
+HETATM   12 C12  BZP A   1      -3.699   0.134   0.515  1.00  0.00           C
+HETATM   13 C13  BZP A   1      -2.981  -1.014   0.222  1.00  0.00           C
+HETATM   14 C14  BZP A   1      -1.735  -0.921  -0.376  1.00  0.00           C
+HETATM   15 H15  BZP A   1       0.400   0.455   1.420  1.00  0.00           H
+HETATM   16 H16  BZP A   1       2.447  -0.040   2.683  1.00  0.00           H
+HETATM   17 H17  BZP A   1       4.499  -0.748   1.501  1.00  0.00           H
+HETATM   18 H18  BZP A   1       4.504  -0.902  -0.967  1.00  0.00           H
+HETATM   19 H19  BZP A   1       2.454  -0.394  -2.251  1.00  0.00           H
+HETATM   20 H20  BZP A   1      -1.520   2.453  -0.631  1.00  0.00           H
+HETATM   21 H21  BZP A   1      -3.730   2.276   0.443  1.00  0.00           H
+HETATM   22 H22  BZP A   1      -4.678   0.057   0.965  1.00  0.00           H
+HETATM   23 H23  BZP A   1      -3.390  -1.986   0.451  1.00  0.00           H
+HETATM   24 H24  BZP A   1      -1.174  -1.809  -0.620  1.00  0.00           H
+ENDMDL
+MODEL       10
+REMARK   1 ANCHOR_NAME MECI_S1S0_stretched_CO
+HETATM    1 O1   BZP A   1       0.159  -1.440  -2.168  1.00  0.00           O
+HETATM    2 C2   BZP A   1       0.053  -0.306  -1.355  1.00  0.00           C
+HETATM    3 C3   BZP A   1       1.245  -0.193  -0.505  1.00  0.00           C
+HETATM    4 C4   BZP A   1       1.233   0.136   0.858  1.00  0.00           C
+HETATM    5 C5   BZP A   1       2.422   0.318   1.533  1.00  0.00           C
+HETATM    6 C6   BZP A   1       3.642   0.138   0.894  1.00  0.00           C
+HETATM    7 C7   BZP A   1       3.663  -0.233  -0.443  1.00  0.00           C
+HETATM    8 C8   BZP A   1       2.487  -0.412  -1.135  1.00  0.00           C
+HETATM    9 C9   BZP A   1      -1.204  -0.104  -0.654  1.00  0.00           C
+HETATM   10 C10  BZP A   1      -1.460   1.100   0.017  1.00  0.00           C
+HETATM   11 C11  BZP A   1      -2.694   1.331   0.587  1.00  0.00           C
+HETATM   12 C12  BZP A   1      -3.696   0.371   0.504  1.00  0.00           C
+HETATM   13 C13  BZP A   1      -3.461  -0.808  -0.188  1.00  0.00           C
+HETATM   14 C14  BZP A   1      -2.236  -1.049  -0.773  1.00  0.00           C
+HETATM   15 H15  BZP A   1       0.304   0.223   1.397  1.00  0.00           H
+HETATM   16 H16  BZP A   1       2.395   0.583   2.580  1.00  0.00           H
+HETATM   17 H17  BZP A   1       4.564   0.260   1.443  1.00  0.00           H
+HETATM   18 H18  BZP A   1       4.605  -0.387  -0.949  1.00  0.00           H
+HETATM   19 H19  BZP A   1       2.493  -0.697  -2.175  1.00  0.00           H
+HETATM   20 H20  BZP A   1      -0.695   1.862   0.061  1.00  0.00           H
+HETATM   21 H21  BZP A   1      -2.881   2.265   1.095  1.00  0.00           H
+HETATM   22 H22  BZP A   1      -4.653   0.548   0.971  1.00  0.00           H
+HETATM   23 H23  BZP A   1      -4.242  -1.548  -0.275  1.00  0.00           H
+HETATM   24 H24  BZP A   1      -2.043  -1.958  -1.319  1.00  0.00           H
+ENDMDL
+MODEL       11
+REMARK   1 ANCHOR_NAME Seam_ortho_attack
+HETATM    1 O1   BZP A   1      -0.078  -2.166   1.308  1.00  0.00           O
+HETATM    2 C2   BZP A   1      -0.194  -0.943   0.865  1.00  0.00           C
+HETATM    3 C3   BZP A   1       1.087  -0.365   0.543  1.00  0.00           C
+HETATM    4 C4   BZP A   1       2.085  -1.187   1.123  1.00  0.00           C
+HETATM    5 C5   BZP A   1       3.412  -0.896   0.921  1.00  0.00           C
+HETATM    6 C6   BZP A   1       3.784   0.199   0.146  1.00  0.00           C
+HETATM    7 C7   BZP A   1       2.801   0.987  -0.444  1.00  0.00           C
+HETATM    8 C8   BZP A   1       1.462   0.703  -0.277  1.00  0.00           C
+HETATM    9 C9   BZP A   1      -1.306  -0.320   0.176  1.00  0.00           C
+HETATM   10 C10  BZP A   1      -1.499   1.068   0.191  1.00  0.00           C
+HETATM   11 C11  BZP A   1      -2.621   1.614  -0.395  1.00  0.00           C
+HETATM   12 C12  BZP A   1      -3.564   0.800  -1.010  1.00  0.00           C
+HETATM   13 C13  BZP A   1      -3.397  -0.577  -0.995  1.00  0.00           C
+HETATM   14 C14  BZP A   1      -2.285  -1.142  -0.411  1.00  0.00           C
+HETATM   15 H15  BZP A   1       1.774  -1.998   1.763  1.00  0.00           H
+HETATM   16 H16  BZP A   1       4.175  -1.516   1.370  1.00  0.00           H
+HETATM   17 H17  BZP A   1       4.826   0.431  -0.010  1.00  0.00           H
+HETATM   18 H18  BZP A   1       3.089   1.822  -1.067  1.00  0.00           H
+HETATM   19 H19  BZP A   1       0.726   1.285  -0.808  1.00  0.00           H
+HETATM   20 H20  BZP A   1      -0.800   1.706   0.711  1.00  0.00           H
+HETATM   21 H21  BZP A   1      -2.767   2.684  -0.365  1.00  0.00           H
+HETATM   22 H22  BZP A   1      -4.425   1.239  -1.492  1.00  0.00           H
+HETATM   23 H23  BZP A   1      -4.139  -1.218  -1.449  1.00  0.00           H
+HETATM   24 H24  BZP A   1      -2.146  -2.212  -0.395  1.00  0.00           H
+ENDMDL
+END

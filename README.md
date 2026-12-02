@@ -1,106 +1,129 @@
-# Benzophenone PES Geometry Dataset (`N = 1,182`)
+# Photosensitizer PES Geometry Database (`24,000` CNPI-Unique Geometries)
 
-A curated, symmetry-aware 66-dimensional nuclear configuration dataset and **Minimum Spanning Tree (MST)** orbital-propagation schedule for **benzophenone** ($\text{C}_{13}\text{H}_{10}\text{O}$, 24 atoms, PubChem CID `3102`), designed to seed high-level multireference / coupled spin-vibronic electronic structure calculations (*ab initio* CASSCF, MRCI, MC-PDFT, CASPT2/NEVPT2, or SF-TDDFT) on HPC clusters.
+A multi-molecule nuclear configuration database and **20-wave Depth-Bounded Minimum Spanning Tree (MST)** orbital-propagation suite for coupled singlet/triplet excited-state potential energy surfaces ($H^d$) of organic photosensitizers.
 
-The sampling strategy adapts the **skeletal-anchor + domain-of-definition** philosophy of the Zhu–Malbon–Wang–Yarkony quasi-diabatic Hamiltonian framework to polyatomic organic photosensitizers, using fast tight-binding surrogates (`GFN2-xTB` on both $S_0$ and variational $T_1$) to cover excited-state bond-length alternation (BLA) inversion, carbonyl pyramidalization, and intersystem-crossing ($S_1/T_2/T_1$) / internal-conversion ($S_1/S_0$) seam corridors prior to adaptive hole-filling.
+Designed to provide the upfront **"first ~80%" global domain-of-definition dataset** for high-level multireference and spin-vibronic *ab initio* calculations (CASSCF, MRCI, MC-PDFT, CASPT2/NEVPT2, or SF-TDDFT) on HPC clusters—adapting the **skeletal-anchor + domain-of-definition** paradigm of the **Zhu–Malbon–Wang–Yarkony** quasi-diabatic Hamiltonian methodology to 66-dimensional organic chromophores.
 
-![Benzophenone Sampling Diagnostics](figures/benzophenone_sampling_diagnostics.png)
-
----
-
-## Dataset Highlights
-
-| Metric | Value |
-| :--- | :--- |
-| **Molecule** | Benzophenone ($\text{C}_{13}\text{H}_{10}\text{O}$, 24 atoms, 66 internal DOFs) |
-| **Final Curated Geometries** | **1,182** (selected from **6,465** clash-free candidates) |
-| **Molecular Symmetry Group** | Exact **$G_8$** nuclear permutation invariance (2 phenyl $180^\circ$ flips $\times$ diaryl exchange) |
-| **Carbonyl Stretch Span $r(\text{C=O})$** | **1.082 – 1.547 Å** ($S_0^{\min} = 1.215\text{ Å}$, $T_1^{\min} = 1.255\text{ Å}$) |
-| **Pyramidalization Span $|\theta_{\text{pyr}}|$** | **0.0° – 43.1°** |
-| **Diaryl Twist Span $(|\tau_1|, |\tau_2|)$** | **0° – 90°** (helical minima, planar & perpendicular TSs, TICT seam) |
-| **MST Orbital-Seeding Graph** | Rooted at `geom_id = 0` (`S0_min_P`), **46 levels**, **median step = 0.156 Å RMSD** (95th pct = **0.205 Å**) |
-
-### Breakdown of the 1,182 Geometries
-
-| Category | Count | Share | Description |
-| :--- | ---: | ---: | :--- |
-| `wigner_T1` | 500 | 42.3% | Projected 0 K & broadened ($1.25\times$) harmonic Wigner cloud around variational $T_1^{\min}$ (`uhf=2`, 62 stiff modes $\ge 150\text{ cm}^{-1}$) |
-| `wigner_S0` | 302 | 25.5% | Projected 0 K & broadened ($1.25\times$) harmonic Wigner cloud around $S_0^{\min}$ (Franck–Condon absorption wavepacket) |
-| `md_T1` | 173 | 14.6% | Variational $T_1$ (`uhf=2`) Langevin MD at 550 K and 850 K |
-| `md_S0` | 169 | 14.3% | Ground-state $S_0$ Langevin MD at 550 K and 850 K |
-| `geodesic_tube` | 18 | 1.5% | Geodesic pathways (`geodesic-interpolate`) + stiff-mode ZPE reaction tubes across anchor pairs |
-| `anchor` | 11 | 0.9% | Unconstrained $S_0$ (`P`/`M`) & $T_1$ minima + 8 restrained TS, $S_1/T_2/T_1$ ISC, TICT, and $S_1/S_0$ MECI prototypes |
-| `seam_fan` | 9 | 0.8% | Extended $\text{C=O}$ stretch ($1.24\text{–}1.54\text{ Å}$) and pyramidalization seam grid |
+![Photosensitizer Overview](figures/photosensitizers_2d_overview.png)
 
 ---
 
-## Repository Structure
+## Benchmark Molecules Overview
+
+| Molecule | Formula (CID) | Atoms / DOFs | Feasible CNPI Group | Curated Points | Global Symmetry Images | MST Waves (`max_depth`) | Key Nonadiabatic & Photochemical Channels Covered |
+| :--- | :--- | ---: | :--- | ---: | ---: | ---: | :--- |
+| **Benzophenone** | $\text{C}_{13}\text{H}_{10}\text{O}$ (`3102`) | 24 / 66 | **$G_{16}$** (order 16) | **12,000** | **192,000** | **20** (median `0.152 Å`) | Diaryl helical/geared/planar torsions, $\text{S}_1({}^1n\pi^*) / \text{T}_2({}^3\pi\pi^*) / \text{T}_1({}^3n\pi^*)$ El-Sayed ISC, quinoidal $\pi\pi^*$, single-ring TICT, pyramidalized $\text{S}_1/\text{S}_0$ MECI |
+| **8-Methoxypsoralen (Methoxsalen, 8-MOP)** | $\text{C}_{12}\text{H}_8\text{O}_4$ (`4114`) | 24 / 66 | **$G_6$** (order 6) | **12,000** | **72,000** | **20** (median `0.145 Å`) | Methoxy out-of-plane torsion + $\text{CH}_3$ rotor, competing pyrone $\text{C3=C4}$ vs. furan $\text{C4'=C5'}$ ${}^3\pi\pi^*$ `[2+2]` states, carbonyl ISC, lactone $\text{C2–O1}$ ring-opening (`1.14–2.03 Å`) & ethylenic-twist $\text{S}_1/\text{S}_0$ MECIs |
+| **Total Database** | — | — | — | **24,000** | **264,000** | **20 waves / mol** | — |
+
+---
+
+## Diagnostic Coverage Maps
+
+### 1. Benzophenone ($\text{C}_{13}\text{H}_{10}\text{O}$, 66 DOFs, $G_{16}$ Fundamental Domain)
+![Benzophenone Diagnostics](figures/benzophenone_sampling_diagnostics.png)
+
+### 2. 8-Methoxypsoralen ($\text{C}_{12}\text{H}_8\text{O}_4$, 66 DOFs, $G_6$ Fundamental Domain)
+![8-Methoxypsoralen Diagnostics](figures/methoxsalen_sampling_diagnostics.png)
+
+---
+
+## Sampling & Symmetry Architecture (How Each 12,000-Point Set Is Built)
+
+Because 66 internal DOFs contain $\binom{66}{2} = 2,145$ bilinear mode–mode pairs and multiple competing spin/orbital configurations, naive ground-state MD leaves large excited-state holes. Each molecule's 12,000-point dataset is constructed from **~29,000–30,000 clash-free candidates** across five complementary strata using fast `GFN2-xTB` surrogates:
+
+1. **Exact Feasible CNPI Dirichlet Fundamental-Domain Folding:**
+   - **Benzophenone ($G_{16}$):** Two $180^\circ$ phenyl flips ($2 \times 2$) $\times$ diaryl ring swap ($\times 2$) $\times$ spatial inversion $E^*$ ($\times 2$).
+   - **8-Methoxypsoralen ($G_6$):** Three proper cyclic $-\text{CH}_3$ rotations $\{I, (123), (132)\}$ (parity $+1$) plus three odd $-\text{CH}_3$ transpositions paired with spatial inversion $\{(12)^*, (23)^*, (13)^*\}$ (parity $-1$), **strictly preserving tetrahedral methyl chirality** while folding $-\tau_{\text{OMe}} \leftrightarrow +\tau_{\text{OMe}}$ and out-of-plane ring puckering.
+   - Vectorized batch SVD maps every candidate into the unique Dirichlet cell closest in proper $SO(3)$ Kabsch RMSD to a symmetry-broken `S0_min` template.
+
+2. **Fiber-Bundle LAC Grids $\times$ Local Randomized Sobol-Wigner Clouds (`lac_sobol_wigner` + `core_anchors`, ~3,000 points/mol):**
+   - Optimizes 36–38 relaxed Large-Amplitude Coordinate (LAC) grid nodes across $S_0$ (`uhf=0`) and variational $T_1$ (`uhf=2`), computes **30–31 local 66-DOF Hessians**, projects out soft torsional rotors ($< 150\text{ cm}^{-1}$) to avoid rectilinear $\text{C–H}$ stretching artifacts, and samples multi-shell ($0.75\times, 1.05\times, 1.38\times$) **randomized Sobol quasi-Monte Carlo Wigner** distributions.
+
+3. **Systematic 1D All-Mode & 2D 105-Pair Vibronic Coupling Stencils (`vibronic_stencils`, ~2,600 points/mol):**
+   - Full 1D sweeps ($\pm 0.90\sigma, \pm 1.85\sigma$) along all stiff modes ($\ge 150\text{ cm}^{-1}$) around 5 key anchors + $4 \times 4$ 2D bilinear grids across all $\binom{15}{2} = 105$ pairs of the **15 programmatically ranked photophysical tuning/coupling modes** on $S_0$ and $T_1$.
+
+4. **$\pi\pi^*$ & Charge-Transfer Spin/Charge Surrogates (`pipi_ct_surrogates`, ~1,600 points/mol):**
+   - Optimizations, Hessians, Sobol-Wigner clouds, and 600–800 K Langevin MD on variational **quintet (`uhf=4`)**, **radical anion (`charge=-1, uhf=1`)**, **radical cation (`charge=+1, uhf=1`)**, and **site-localized ${}^3\pi\pi^*$** surfaces (single-ring $\pi\pi^*$ in benzophenone; pyrone $\text{C3=C4}$ vs. furan $\text{C4'=C5'}$ ${}^3\pi\pi^*$ in 8-methoxypsoralen).
+
+5. **Multi-Dimensional Crossing-Seam Slices & Geodesic Pathways (`seam_slices_geodesics`, ~2,200 points/mol):**
+   - ~75–78 relaxed 3D seam-slice backbone nodes sweeping torsions $\times$ bond stretches $\times$ pyramidalization/puckering (including lactone $\text{C2–O1}$ ring-opening up to ~1.9 Å in 8-MOP), dressed with local Sobol stencils and 23–28 `geodesic-interpolate` reaction pathways.
+
+6. **Multi-Temperature Langevin MD & 2D Well-Tempered Metadynamics (`md_metadynamics`, ~2,600 points/mol):**
+   - 16 parallel trajectories (22.4 ps/mol at 450–950 K across $S_0$, $T_1$, quintet, and radical-ion surfaces), including 2D Well-Tempered Metadynamics to sample high-energy anharmonic valleys up to ~5 eV.
+
+7. **Stratified 276-Pair CNPI-FPS & 20-Wave Depth-Bounded MST (`max_depth = 20`):**
+   - Exact CNPI-invariant Farthest-Point Sampling over all $\binom{24}{2} = 276$ weighted interatomic distances plus $|\sin\theta_{\text{pyr}}|$ selects 12,000 energy-screened geometries per molecule.
+   - Depth-constrained Prim's MST (`max_depth = 20`) roots each molecule at `geom_id = 0` (`S0_min`) and sequentially Kabsch-aligns every child into its parent's 3D frame so HPC CASSCF/MRCI active-space orbitals propagate cleanly in **20 parallel SLURM waves** (~600 concurrent jobs/wave).
+
+---
+
+## Repository Layout
 
 ```text
-benzophenone-pes-geometries/
+photosensitizer-pes-geometries/
 ├── README.md
 ├── LICENSE
 ├── pyproject.toml
 ├── data/
-│   ├── benzophenone_1182_mst_aligned.xyz      # Extended XYZ (1,182 MST-ordered, Kabsch-aligned frames)
-│   ├── benzophenone_pes_dataset.h5            # Compressed HDF5 archive (coords, G8 perms, MST, modes, energies)
-│   ├── mst_orbital_propagation_schedule.csv   # Tabular job schedule & collective variables
-│   ├── skeletal_anchors_11.json               # 11 reference minima, TS, and seam-prototype structures
-│   └── skeletal_anchors_11.pdb                # Multi-MODEL PDB of the 11 skeletal anchors
+│   ├── catalog.json                                   # Machine-readable database index
+│   ├── benzophenone/
+│   │   ├── benzophenone_12000_mst_aligned.xyz         # Extended XYZ (12,000 G16-unique frames)
+│   │   ├── benzophenone_pes_dataset.h5                # Compressed HDF5 archive
+│   │   ├── mst_orbital_propagation_schedule.csv       # 20-wave HPC job schedule & CVs
+│   │   ├── skeletal_anchors_14.json
+│   │   └── skeletal_anchors_14.pdb
+│   └── methoxsalen_8mop/
+│       ├── methoxsalen_12000_mst_aligned.xyz          # Extended XYZ (12,000 G6-unique frames)
+│       ├── methoxsalen_pes_dataset.h5                 # Compressed HDF5 archive
+│       ├── mst_orbital_propagation_schedule.csv       # 20-wave HPC job schedule & CVs
+│       ├── skeletal_anchors_15.json
+│       └── skeletal_anchors_15.pdb
 ├── figures/
-│   └── benzophenone_sampling_diagnostics.png  # 4-panel configuration-space & MST step-size diagnostic plot
+│   ├── photosensitizers_2d_overview.png               # 2D ACS 1996 chemical structures
+│   ├── benzophenone_sampling_diagnostics.png          # 6-panel diagnostics (Benzophenone)
+│   └── methoxsalen_sampling_diagnostics.png           # 6-panel diagnostics (8-Methoxypsoralen)
 └── scripts/
-    ├── stage1_anchors.py                      # Topology, G8 group builder, and anchor optimizer
-    ├── stage2_sampling.py                     # Hessians, projected Wigner, geodesics, and S0/T1 Langevin MD
-    ├── stage3_fps_mst_export.py               # G8-invariant chromophore-weighted FPS & MST builder
-    └── inspect_dataset.py                     # Dataset verifier and summary reader
+    ├── inspect_database.py                            # Unified multi-molecule verifier & summary CLI
+    ├── benzophenone/                                  # 4-stage G16 pipeline for Benzophenone
+    └── methoxsalen_8mop/                              # 4-stage G6 pipeline for 8-Methoxypsoralen
 ```
 
 ---
 
-## Supercomputer Usage: Orbital Propagation Along the MST
-
-Every geometry (`geom_id = 0 … 1181`) in `data/benzophenone_1182_mst_aligned.xyz` and `data/benzophenone_pes_dataset.h5` is **already Kabsch-aligned into the 3D Cartesian frame of its MST parent** (`mst_parent_id`), ordered by breadth-first tree depth (`mst_depth = 0 … 46`).
-
-To preserve active-space character in CASSCF / MRCI / MC-PDFT across all 1,182 geometries:
-1. Run `geom_id = 0` (`mst_depth = 0`, `S0_min_P`) first with your curated `(n, π, π*)` active space.
-2. Submit each subsequent `mst_depth = d` (`d = 1 … 46`) as an **embarrassingly parallel SLURM job array**, reading the converged orbital file (`.orb` / `.wfu` / `.gbw`) of `mst_parent_id` from `d - 1`:
+## HPC Cluster Usage: Wave-Parallel Orbital Seeding
 
 ```python
+import json
 import h5py
 import pandas as pd
 
-sched = pd.read_csv("data/mst_orbital_propagation_schedule.csv")
-with h5py.File("data/benzophenone_pes_dataset.h5", "r") as hf:
-    coords = hf["positions_angstrom"][:]  # shape: (1182, 24, 3)
-    symbols = [s.decode() for s in hf["atomic_symbols"][:]]
+with open("data/catalog.json") as f:
+    catalog = json.load(f)
 
-for depth, level_df in sched.groupby("mst_depth"):
-    print(f"MST Depth {depth:2d}: {len(level_df):4d} parallel single-point/gradient/coupling jobs")
+for mol in catalog["molecules"]:
+    sched = pd.read_csv(f"{mol['directory']}/{mol['mst_schedule_csv']}")
+    with h5py.File(f"{mol['directory']}/{mol['hdf5_file']}", "r") as hf:
+        coords = hf["positions_angstrom"][:]  # (12000, 24, 3), Kabsch-aligned to mst_parent_id
+        symbols = [s.decode() for s in hf["atomic_symbols"][:]]
+    print(f"{mol['name']}: {len(coords):,} geometries across {sched['mst_depth'].max()} parallel waves")
 ```
 
----
-
-## Reproducing or Extending the Sampling Locally
-
-With [`uv`](https://docs.astral.sh/uv/) (Python 3.10–3.12):
+## Reproducing or Verifying Locally
 
 ```bash
 uv venv --python 3.12 .venv
 uv pip install --python .venv/bin/python -r pyproject.toml
 
-.venv/bin/python scripts/inspect_dataset.py
-
-# Optional: re-run full sampling pipeline (~6–8 min on a laptop CPU)
-.venv/bin/python scripts/stage1_anchors.py
-.venv/bin/python scripts/stage2_sampling.py
-.venv/bin/python scripts/stage3_fps_mst_export.py
+# Inspect all molecules in the database
+.venv/bin/python scripts/inspect_database.py
 ```
 
-## Methodological References
+## References
 
-* Wang, Y.; Xie, C.; Guo, H.; Yarkony, D. R. *A Quasi-Diabatic Representation of the 1,2¹A States of Methylamine*. *J. Phys. Chem. A* **2019**, *123* (25), 5231–5241. (`10.1021/acs.jpca.9b03801`)
-* Zhu, X.; Yarkony, D. R. *Quasi-diabatic representations of adiabatic potential energy surfaces coupled by conical intersections including bond breaking*. *J. Chem. Phys.* **2012**, *137*, 22A511; **2014**, *140*, 024112.
-* Malbon, C. L.; Zhu, X.; Guo, H.; Yarkony, D. R. *J. Chem. Phys.* **2016**, *145*, 234111; Malbon, C. L.; Yarkony, D. R. *J. Phys. Chem. A* **2015**, *119*, 7498–7509.
-* Zhu, X.; Thompson, K. C.; Martínez, T. J. *Geodesic interpolation for reaction pathways*. *J. Chem. Phys.* **2019**, *150*, 164103.
-* Bannwarth, C.; Ehlert, S.; Grimme, S. *GFN2-xTB—An Accurate and Broadly Parametrized Self-Consistent Tight-Binding Quantum Chemical Method*. *J. Chem. Theory Comput.* **2019**, *15*, 1652–1671.
+1. Wang, Y.; Xie, C.; Guo, H.; Yarkony, D. R. *A Quasi-Diabatic Representation of the 1,2¹A States of Methylamine*. *J. Phys. Chem. A* **2019**, *123* (25), 5231–5241 (`10.1021/acs.jpca.9b03801`).
+2. Zhu, X.; Yarkony, D. R. *J. Chem. Phys.* **2012**, *137*, 22A511; **2014**, *140*, 024112; **2016**, *144*, 024105.
+3. Malbon, C. L.; Zhu, X.; Guo, H.; Yarkony, D. R. *J. Chem. Phys.* **2016**, *145*, 234111; Malbon, C. L.; Yarkony, D. R. *J. Phys. Chem. A* **2015**, *119*, 7498–7509.
+4. Tatchen, J.; Marian, C. M. *On the performance of approximate spin–orbit Hamiltonians in light molecules: The singlet–triplet intersystem crossing in psoralen*. *Phys. Chem. Chem. Phys.* **2006**, *8*, 2133–2144; Serrano-Andrés, L.; Merchán, M. *J. Photochem. Photobiol. C* **2009**, *10*, 21–32.
+5. Zhu, X.; Thompson, K. C.; Martínez, T. J. *Geodesic interpolation for reaction pathways*. *J. Chem. Phys.* **2019**, *150*, 164103.
+6. Bannwarth, C.; Ehlert, S.; Grimme, S. *GFN2-xTB*. *J. Chem. Theory Comput.* **2019**, *15*, 1652–1671.

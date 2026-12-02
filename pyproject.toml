@@ -1,7 +1,7 @@
 [project]
-name = "benzophenone-pes-geometries"
-version = "0.1.0"
-description = "Multi-manifold geometry sampling and Minimum Spanning Tree orbital-seeding dataset for Benzophenone (C13H10O, 66 DOFs)"
+name = "photosensitizer-pes-geometries"
+version = "0.2.0"
+description = "Symmetry-canonicalized nuclear configuration datasets and depth-bounded Minimum Spanning Tree orbital-seeding schedules for organic photosensitizer potential energy surfaces"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }

@@ -1,6 +1,6 @@
 {
   "database_name": "Photosensitizer PES Geometry Database",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "CNPI-symmetry-canonicalized nuclear configuration datasets and depth-bounded Minimum Spanning Tree (MST) orbital-seeding schedules for organic photosensitizer coupled potential energy surfaces.",
   "molecules": [
     {
@@ -50,6 +50,30 @@
       "anchors_json": "skeletal_anchors_15.json",
       "anchors_pdb": "skeletal_anchors_15.pdb",
       "diagnostic_figure": "figures/methoxsalen_sampling_diagnostics.png"
+    },
+    {
+      "id": "thioxanthone",
+      "name": "Thioxanthone (9H-Thioxanthen-9-one)",
+      "formula": "C13H8OS",
+      "pubchem_cid": 10295,
+      "smiles": "C1=CC=C2C(=C1)C(=O)C3=CC=CC=C3S2",
+      "photophysical_class": "Sulfur-bridged tricyclic ketone (UVA/violet-visible sensitizer; 4-state S2/S1/T2/T1 El-Sayed manifold, heavy-atom S SOC, butterfly folding & C-S ring-opening MECI)",
+      "n_atoms": 23,
+      "internal_dofs": 63,
+      "cnpi_group": "G4",
+      "cnpi_order": 4,
+      "n_geometries": 12000,
+      "effective_global_images": 48000,
+      "n_raw_candidates": 29886,
+      "mst_max_depth": 20,
+      "mst_median_rmsd_A": 0.1346,
+      "directory": "data/thioxanthone",
+      "xyz_file": "thioxanthone_12000_mst_aligned.xyz",
+      "hdf5_file": "thioxanthone_pes_dataset.h5",
+      "mst_schedule_csv": "mst_orbital_propagation_schedule.csv",
+      "anchors_json": "skeletal_anchors_16.json",
+      "anchors_pdb": "skeletal_anchors_16.pdb",
+      "diagnostic_figure": "figures/thioxanthone_sampling_diagnostics.png"
     }
   ]
 }

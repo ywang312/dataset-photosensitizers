@@ -1,7 +1,7 @@
 [project]
-name = "photosensitizer-pes-geometries"
+name = "dataset-photosensitizers"
 version = "0.2.0"
-description = "Symmetry-canonicalized nuclear configuration datasets and depth-bounded Minimum Spanning Tree orbital-seeding schedules for organic photosensitizer potential energy surfaces"
+description = "CNPI-symmetry-canonicalized nuclear configuration datasets and depth-bounded Minimum Spanning Tree orbital-seeding schedules for organic photosensitizer potential energy surfaces"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
@@ -16,3 +16,6 @@ dependencies = [
     "geodesic-interpolate>=1.0.0",
     "tblite>=0.4.0",
 ]
+
+[project.urls]
+Repository = "https://github.com/ywang312/dataset-photosensitizers"

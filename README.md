@@ -60,13 +60,16 @@ Because 66 internal DOFs contain $\binom{66}{2} = 2,145$ bilinear mode–mode pa
 
 ## Repository Layout
 
+Each photosensitizer is categorized under its own subdirectory in `data/<molecule_id>/` and `scripts/<molecule_id>/`, indexed centrally by `data/catalog.json`:
+
 ```text
-photosensitizer-pes-geometries/
+dataset-photosensitizers/
 ├── README.md
 ├── LICENSE
+├── .gitignore
 ├── pyproject.toml
 ├── data/
-│   ├── catalog.json                                   # Machine-readable database index
+│   ├── catalog.json                                   # Machine-readable multi-molecule database index
 │   ├── benzophenone/
 │   │   ├── benzophenone_12000_mst_aligned.xyz         # Extended XYZ (12,000 G16-unique frames)
 │   │   ├── benzophenone_pes_dataset.h5                # Compressed HDF5 archive

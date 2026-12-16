@@ -1,0 +1,29 @@
+# Python & virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Scratch / large raw sampling pools
+scratch_work*/
+scratch/
+*.tmp
+*.log
+
+# Electronic structure scratch & orbital binaries (HPC runs)
+*.gbw
+*.wfu
+*.orb
+*.chk
+*.fchk
+*.molden
+*.int
+WORK/
+
+# OS metadata
+.DS_Store
+Thumbs.db

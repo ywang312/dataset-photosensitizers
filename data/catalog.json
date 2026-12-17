@@ -1,12 +1,13 @@
 {
   "database_name": "Photosensitizer PES Geometry Database",
-  "version": "0.3.0",
-  "description": "CNPI-symmetry-canonicalized nuclear configuration datasets and depth-bounded Minimum Spanning Tree (MST) orbital-seeding schedules for organic photosensitizer coupled potential energy surfaces.",
+  "version": "0.4.0",
+  "description": "CNPI-symmetry-canonicalized nuclear configuration datasets and depth-bounded Minimum Spanning Tree (MST) orbital-seeding schedules for organic and pharmaceutical photosensitizer coupled potential energy surfaces.",
   "molecules": [
     {
       "id": "benzophenone",
       "name": "Benzophenone",
       "formula": "C13H10O",
+      "charge": 0,
       "pubchem_cid": 3102,
       "smiles": "O=C(c1ccccc1)c1ccccc1",
       "photophysical_class": "Symmetric diaryl ketone (UV triplet sensitizer, near-unity El-Sayed S1->T2->T1 ISC)",
@@ -31,6 +32,7 @@
       "id": "methoxsalen_8mop",
       "name": "8-Methoxypsoralen (Methoxsalen)",
       "formula": "C12H8O4",
+      "charge": 0,
       "pubchem_cid": 4114,
       "smiles": "COC1=C2C(=CC3=C1OC=C3)C=CC(=O)O2",
       "photophysical_class": "Tricyclic furocoumarin (clinical UVA PUVA photosensitizer; competing pyrone/furan 3pipi*, carbonyl ISC, & lactone-opening S1/S0 MECI)",
@@ -55,6 +57,7 @@
       "id": "thioxanthone",
       "name": "Thioxanthone (9H-Thioxanthen-9-one)",
       "formula": "C13H8OS",
+      "charge": 0,
       "pubchem_cid": 10295,
       "smiles": "C1=CC=C2C(=C1)C(=O)C3=CC=CC=C3S2",
       "photophysical_class": "Sulfur-bridged tricyclic ketone (UVA/violet-visible sensitizer; 4-state S2/S1/T2/T1 El-Sayed manifold, heavy-atom S SOC, butterfly folding & C-S ring-opening MECI)",
@@ -74,6 +77,31 @@
       "anchors_json": "skeletal_anchors_16.json",
       "anchors_pdb": "skeletal_anchors_16.pdb",
       "diagnostic_figure": "figures/thioxanthone_sampling_diagnostics.png"
+    },
+    {
+      "id": "methylene_blue",
+      "name": "Methylene Blue+ (3,7-Bis(dimethylamino)phenothiazin-5-ium)",
+      "formula": "C16H18N3S+",
+      "charge": 1,
+      "pubchem_cid": 4139,
+      "smiles": "CN(C)C1=CC2=C(C=C1)N=C3C=CC(=[N+](C)C)C=C3S2",
+      "photophysical_class": "Non-carbonyl phenothiazinium monocation (FDA-approved 664 nm red clinical PDT drug; N10...S5 butterfly-assisted ISC, dual -NMe2 TICT, & Type I MB./Leuco vs Type II 1O2 channels)",
+      "n_atoms": 38,
+      "internal_dofs": 108,
+      "cnpi_group": "G1296",
+      "cnpi_order": 1296,
+      "n_geometries": 12000,
+      "effective_global_images": 15552000,
+      "n_raw_candidates": 28611,
+      "mst_max_depth": 20,
+      "mst_median_rmsd_A": 0.1484,
+      "directory": "data/methylene_blue",
+      "xyz_file": "methylene_blue_12000_mst_aligned.xyz",
+      "hdf5_file": "methylene_blue_pes_dataset.h5",
+      "mst_schedule_csv": "mst_orbital_propagation_schedule.csv",
+      "anchors_json": "skeletal_anchors_16.json",
+      "anchors_pdb": "skeletal_anchors_16.pdb",
+      "diagnostic_figure": "figures/methylene_blue_sampling_diagnostics.png"
     }
   ]
 }
